@@ -1,4 +1,3 @@
-# Criteria
 - The management of your window must remain smooth
 - Display different wall textures that vary depending on which side the wall is facing
 - Set the floor and ceiling colors to two different ones
