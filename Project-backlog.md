@@ -28,4 +28,7 @@
     - Create window with appropriate size
     - Hooks for ESC and close icon
 - Render map
+    - Raycasting logic
 - Player movement
+    - Key bindings
+    - Rotating view
