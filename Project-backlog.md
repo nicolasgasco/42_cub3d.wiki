@@ -4,6 +4,10 @@
 
 ## Mandatory part
 - Parsing map
+    - Error handling
+        1. Number of arguments
+        2. File extension
+        3. 
 - Window
 - Render map
 - Player movement
