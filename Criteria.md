@@ -8,3 +8,10 @@
     - ESC -> close the window and quit the program cleanly
     - Click red cross -> close the window and quit the program cleanly
     - Use of images of the minilibX is strongly recommended
+- Map:
+    - 6 possible characters: 0 empty space, 1 wall, and N,S,E, W -> player’s start position and orientation.
+    - Map must be closed/surrounded by walls
+    - Except for the map content, each type of element can be separated by one or more empty line(s)
+    - Except for the map, each type of element can be set in any order in the file.
+    - Except for the map, each type of information from an element can be separated by one or more space(s)
+    - Spaces are a valid part of the map
