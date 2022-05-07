@@ -15,3 +15,4 @@
     - Except for the map, each type of element can be set in any order in the file.
     - Except for the map, each type of information from an element can be separated by one or more space(s)
     - Spaces are a valid part of the map
+- Each element firsts information is the type identifier: NO, SO, EA, WE, F, C
