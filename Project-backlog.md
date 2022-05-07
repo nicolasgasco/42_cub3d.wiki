@@ -16,6 +16,11 @@
             - F, C:
                 - In range (0 to 255)
                 - Not the same color
+        4. Map validation:
+            - Only 6 possible characters: 1, 0, N, S, E, W
+            - N, S, E, W:
+                - Only one of them
+            - Map surronded by walls (1)
 - Window
 - Render map
 - Player movement
