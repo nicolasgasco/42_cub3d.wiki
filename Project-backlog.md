@@ -25,5 +25,7 @@
         - Generate map `struct` with map data from file
         - Add new data to struct describing map (e.g. height and width)
 - Window
+    - Create window with appropriate size
+    - Hooks for ESC and close icon
 - Render map
 - Player movement
