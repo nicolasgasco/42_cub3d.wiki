@@ -21,6 +21,9 @@
             - N, S, E, W:
                 - Only one of them
             - Map surronded by walls (1)
+    - Parsing:
+        - Generate map `struct` with map data from file
+        - Add new data to struct describing map (e.g. height and width)
 - Window
 - Render map
 - Player movement
