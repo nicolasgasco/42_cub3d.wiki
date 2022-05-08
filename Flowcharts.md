@@ -1,2 +1,4 @@
 # Flowcharts
-* Map parsing:
+- Map parsing:
+    - Error handling:
+        - Number of arguments: 
