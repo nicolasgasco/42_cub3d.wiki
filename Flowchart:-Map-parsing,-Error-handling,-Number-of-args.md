@@ -1,1 +1,1 @@
-![Flowchart of Map parsing - Error handling - Number of args](https://raw.githubusercontent.com/nicolasgasco/42_cube3d/004774b550e643212a5e0ea9b2c316160c4fb9df/flowcharts/map_parsing/map_parsing__error_handling__num_args.svg)
+![Flowchart of Map parsing - Error handling - Number of args](https://github.com/nicolasgasco/42_cube3d/blob/main/flowcharts/map_parsing/map-parsing_error-handling_map-validation.svg)
