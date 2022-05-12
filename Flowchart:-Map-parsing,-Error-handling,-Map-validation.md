@@ -1,1 +1,1 @@
-<img src="https://github.com/nicolasgasco/42_cube3d/blob/main/flowcharts/map_parsing/map-parsing_error-handling_map-validation.svg" width="1000">
+<img src="https://github.com/nicolasgasco/42_cube3d/blob/main/flowcharts/map_parsing/map-parsing_error-handling_map-validation.svg" width="1800">
