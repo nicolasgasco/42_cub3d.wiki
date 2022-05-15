@@ -1,5 +1,5 @@
 - Map
-
+```
 Structure containing data related to each block of the map.
 typedef struct MapBlockData {
    char map_char;
