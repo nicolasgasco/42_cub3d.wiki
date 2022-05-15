@@ -7,7 +7,14 @@ typedef struct MapBlockData {
    ...  
 } map_block;
 ```
-
+```
+//Structure containing orientation paths
+typedef struct OrientationData {
+    char *no_path;
+    char *so_path;
+    char *we_path;
+    char *ea_path;
+} t_orientation_data;
 ```
 // Structure containing all data related to map
 
