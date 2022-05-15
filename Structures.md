@@ -1,21 +1,17 @@
 - Map
-```
-struct OrientationCharsCounters {
-   int    n_count = 0;
-   int    e_count= 0;
-   int    s_count = 0;
-   int    w_count = 0;
-} map_chars_counters;
 
+Structure containing data related to each block of the map.
 typedef struct MapBlockData {
    char map_char;
    ...  
 } map_block;
+```
 
+Structure containing all data related to map
+```
 typedef struct MapData {
-    struct    *map_chars_counters; 
-    int    map_width; // in order to iterate
-    int    map_height; // in order to iterate
+    int    map_width;
+    int    map_height;
     map_block    *map_blocks;
 } t_map_data;
 ```
