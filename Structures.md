@@ -9,6 +9,7 @@ typedef struct MapBlockData {
 ```
 ```
 // Structure containing orientation paths
+
 typedef struct OrientationData {
     char *no_path;
     char *so_path;
@@ -19,6 +20,7 @@ typedef struct OrientationData {
 
 ```
 // Structure containing floor and ceiling colors
+
 typedef struct FloorCeilingColors {
     int *c_color = {0, 0, 0};
     int *f_color = {0, 0, 0};
