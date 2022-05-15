@@ -1,4 +1,5 @@
-## Map parsing
-### Error handling
-- [Number of arguments](https://github.com/nicolasgasco/42_cube3d/wiki/Flowchart:-Map-parsing,-Error-handling,-Number-of-args)
-- [Map validation](https://github.com/nicolasgasco/42_cube3d/wiki/Flowchart:-Map-parsing,-Error-handling,-Map-validation)
+- Map parsing
+     - [Validation](https://github.com/nicolasgasco/42_cube3d/blob/main/flowcharts/map/validation/complete validation.svg)
+         - [Number of arguments](https://github.com/nicolasgasco/42_cube3d/blob/main/flowcharts/map/validation/number_args.svg)
+         - [Map validation](https://github.com/nicolasgasco/42_cube3d/blob/main/flowcharts/map/validation/map_validation.svg
+
