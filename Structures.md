@@ -35,5 +35,6 @@ typedef struct MapData {
     int                map_height;
     t_map_block        *map_blocks;
     t_orientation_data *orientation_paths;
+    t_fc_colors        *floor_ceiling_colors;
 } t_map_data;
 ```
