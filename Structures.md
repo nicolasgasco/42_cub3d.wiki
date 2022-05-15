@@ -8,13 +8,21 @@ typedef struct MapBlockData {
 } t_map_block;
 ```
 ```
-//Structure containing orientation paths
+// Structure containing orientation paths
 typedef struct OrientationData {
     char *no_path;
     char *so_path;
     char *we_path;
     char *ea_path;
 } t_orientation_data;
+```
+
+```
+// Structure containing floor and ceiling colors
+typedef struct FloorCeilingColors {
+    int *c_color = {0, 0, 0};
+    int *f_color = {0, 0, 0};
+} t_fc_colors;
 ```
 
 ```
