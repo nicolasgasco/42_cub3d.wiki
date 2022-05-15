@@ -16,6 +16,8 @@ typedef struct OrientationData {
     char *ea_path;
 } t_orientation_data;
 ```
+
+```
 // Structure containing all data related to map
 
 typedef struct MapData {
