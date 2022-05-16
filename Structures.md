@@ -1,4 +1,15 @@
 - Map
+    - Map validation
+    ```
+    // Structure containing data used for map validation
+
+    typedef struct MapValidationData {
+        int    width;
+        int    height;
+        char   **map;
+    } t_map_check_data;
+    ```
+
 ```
 // Structure containing data related to each block of the map.
 
