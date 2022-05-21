@@ -25,7 +25,9 @@
 - Window
     - Create window with appropriate size
         - Create connection with mlx API
-        - Create window (640 x 480)
+        - Create window (1280 x 720):
+            * game window (900 x 460)
+            * HUD (bonus)
     - Hooks
         - X button
         - Esc
