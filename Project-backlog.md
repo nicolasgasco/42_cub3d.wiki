@@ -44,9 +44,9 @@
         - Finding intersections
             - Finding horizontal intersections
                 - Find coordinates of intersection with the ray closest to the player
-                    - If facing North
-                        1. 
-
+                    - If facing North -> ay = floor(py / 128) * 128 - 1
+                    - If facing South -> floor(py / 128) * 128 + 64
+                    
 
 - Player movement
     - Key bindings
