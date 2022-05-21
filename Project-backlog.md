@@ -34,12 +34,19 @@
 - Render map
     - Define cube size (128x128x128)
     - Define coordinate system (x, y & degrees for angles)
-- Projection definition
-    - Player's height (128/2), field of view (60º) & position
-    - Dimension of the Projection Plane = 900 x 460 units
-    - Center of the Projection Plane = (450,230)
-    - Distance to the Projection Plane = 779 units (half of PP width divided by tangent(30º))
-    - Angle between subsequent rays = 60/900 degrees
+    - Projection definition
+        - Player's height (128/2), field of view (60º) & position
+        - Dimension of the Projection Plane = 900 x 460 units
+        - Center of the Projection Plane = (450,230)
+        - Distance to the Projection Plane = 779 units (half of PP width divided by tangent(30º))
+        - Angle between subsequent rays = 60/900 degrees
+    - Raycasting
+        - Finding intersections
+            - Finding horizontal intersections
+                - Find coordinates of intersection with the ray closest to the player
+                    - If facing North
+                        1. 
+
 
 - Player movement
     - Key bindings
