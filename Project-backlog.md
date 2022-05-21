@@ -24,7 +24,11 @@
         - Add new data to struct describing map (e.g. height and width)
 - Window
     - Create window with appropriate size
-    - Hooks for ESC and close icon
+        - Create connection with mlx API
+        - Create window (640 x 480)
+    - Hooks
+        - X button
+        - Esc
 - Render map
     - Raycasting logic
 - Player movement
