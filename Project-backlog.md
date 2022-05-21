@@ -27,12 +27,20 @@
         - Create connection with mlx API
         - Create window (1280 x 720):
             * game window (900 x 460)
-            * HUD (bonus)
+            * HUD (bonus) (push images)
     - Hooks
         - X button
         - Esc
 - Render map
-    - Raycasting logic
+    - Define cube size (128x128x128)
+    - Define coordinate system (x, y & degrees for angles)
+- Projection definition
+    - Player's height (128/2), field of view (60º) & position
+    - Dimension of the Projection Plane = 900 x 460 units
+    - Center of the Projection Plane = (450,230)
+    - Distance to the Projection Plane = 779 units (half of PP width divided by tangent(30º))
+    - Angle between subsequent rays = 60/900 degrees
+
 - Player movement
     - Key bindings
     - Rotating view
