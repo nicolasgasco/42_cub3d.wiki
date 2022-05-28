@@ -44,9 +44,23 @@
         - Finding intersections
             - Finding horizontal intersections
                 - Find coordinates of intersection with the ray closest to the player
-                    - If facing North -> ay = floor(py / 128) * 128 - 1
-                    - If facing South -> floor(py / 128) * 128 + 64
-                    
+                    - If facing North -> Ay = floor(Py / 128) * 128 - 1
+                    - If facing South -> Ay = floor(Py / 128) * 128 + 128
+                    - Ax = Px + (Py - Ay) / tan(60)
+                - Divide coordinates by cube size (128).
+                - Check the grid if there is a wall.
+                - If there is no wall extend to C (next intersection)
+                    - If facing North -> Ya = -128
+                    - If facing South -> Ya = 128
+                    - Xa = 128 / tan(60)
+                    - Cy = Ay + Ya
+                    - Cx = Ax + Xa
+                - Repeat the divide & check the grid steps and repeat until wall is found.
+           - Finding vertical intersections
+               - Same as with horizontal but inverting x & y formulas & depending on East or West facing values.
+           - Finding distance to wall
+               - PlayerPointWallPoint = ABS(Px - Wx)/cos(angle between center ray and current ray) = ABS(Py - Wy)/sin(angle between center ray                                                             and current ray)
+           - Select shortest distance to wall
 
 - Player movement
     - Key bindings
