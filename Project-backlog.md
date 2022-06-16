@@ -50,14 +50,14 @@
                 - Divide coordinates by cube size (128).
                 - Check the grid if there is a wall.
                 - If there is no wall extend to C (next intersection)
-                    - If facing North -> Ya = -128
-                    - If facing South -> Ya = 128
+                    - If facing up -> Ya = -128
+                    - If facing down -> Ya = 128
                     - Xa = 128 / tan(60)
                     - Cy = Ay + Ya
                     - Cx = Ax + Xa
                 - Repeat the divide & check the grid steps and repeat until wall is found.
            - Finding vertical intersections
-               - Same as with horizontal but inverting x & y formulas & depending on East or West facing values.
+               - Same as with horizontal but inverting x & y formulas & depending on left or right facing values.
            - Finding distance to wall
                - PlayerPointWallPoint = ABS(Px - Wx)/cos(angle between center ray and current ray) = ABS(Py - Wy)/sin(angle between center ray                                                             and current ray)
            - Select shortest distance to wall
